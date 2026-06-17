@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bsgcqg7p0nyyu"]
+
+[ext_resource type="Script" uid="uid://cckeebchja3cc" path="res://scripts/main_menu.gd" id="1_yqorp"]
+
+[node name="MainMenu" type="Control" unique_id=1748834750]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_yqorp")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=251976133]
+layout_mode = 0
+offset_right = 398.0
+offset_bottom = 748.0
+color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+metadata/_edit_lock_ = true
+
+[node name="CartelCaido" type="Panel" parent="." unique_id=172333673]
+layout_mode = 0
+offset_left = 65.0
+offset_top = 89.0
+offset_right = 336.0
+offset_bottom = 181.0
+
+[node name="TEMPUS" type="Label" parent="CartelCaido" unique_id=1215795855]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = -2.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "TEMPUS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cartel" type="Panel" parent="." unique_id=1121242535]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 240.0
+offset_right = 332.0
+offset_bottom = 333.0
+
+[node name="Timer" type="Label" parent="Cartel" unique_id=1046784689]
+layout_mode = 0
+offset_left = -5.0
+offset_right = 262.0
+offset_bottom = 91.0
+text = "Timer para Músicos"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Empezar" type="Button" parent="." unique_id=846840599]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 458.0
+offset_right = 342.0
+offset_bottom = 538.0
+text = "Empezar ->"
+
+[node name="Configuración" type="Button" parent="." unique_id=2062272039]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 578.0
+offset_right = 342.0
+offset_bottom = 658.0
+text = "Configuración"

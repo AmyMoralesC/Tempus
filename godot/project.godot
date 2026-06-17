@@ -11,8 +11,14 @@ config_version=5
 [application]
 
 config/name="godot"
+run/main_scene="uid://bsgcqg7p0nyyu"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=400
+window/size/viewport_height=750
 
 [physics]
 

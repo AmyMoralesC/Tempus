@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://bvskvti0bkpms"]
+
+[ext_resource type="Script" uid="uid://bve4ldn6ospus" path="res://scripts/setup_screen.gd" id="1_bxa7o"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_imvyw"]
+draw_center = false
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 150
+corner_radius_top_right = 150
+corner_radius_bottom_right = 150
+corner_radius_bottom_left = 150
+corner_detail = 20
+
+[node name="SetupScreen" type="Control" unique_id=1466707918]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_bxa7o")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=346227003]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 750.0
+color = Color(0.20392157, 0.20392157, 0.20392157, 1)
+metadata/_edit_lock_ = true
+
+[node name="Cartel" type="Panel" parent="." unique_id=1100977199]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 86.0
+offset_right = 326.0
+offset_bottom = 165.0
+
+[node name="Pregunta" type="Label" parent="Cartel" unique_id=1539647908]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 250.0
+offset_bottom = 75.0
+text = "¿Cuánto vas a practicar?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Horas" type="LineEdit" parent="." unique_id=524842752]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 358.0
+offset_right = 160.0
+offset_bottom = 389.0
+alignment = 1
+max_length = 2
+
+[node name="hr" type="Label" parent="Horas" unique_id=581443748]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 72.0
+offset_bottom = 79.0
+text = "hr"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Minutos" type="LineEdit" parent="." unique_id=97411553]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 358.0
+offset_right = 240.0
+offset_bottom = 389.0
+
+[node name="mins" type="Label" parent="Minutos" unique_id=374259057]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 72.0
+offset_bottom = 79.0
+text = "mins"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Segundos" type="LineEdit" parent="." unique_id=1351172841]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 358.0
+offset_right = 320.0
+offset_bottom = 389.0
+
+[node name="sec" type="Label" parent="Segundos" unique_id=2068383998]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 72.0
+offset_bottom = 79.0
+text = "sec"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Circulo" type="Panel" parent="." unique_id=1205515130]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 229.0
+offset_right = 364.0
+offset_bottom = 538.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_imvyw")
+
+[node name="Limpiar" type="Button" parent="Circulo" unique_id=1129787252]
+layout_mode = 0
+offset_left = 282.0
+offset_top = -14.0
+offset_right = 314.0
+offset_bottom = 17.0
+text = "x"
+
+[node name="Iniciar" type="Button" parent="." unique_id=1765223651]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 580.0
+offset_right = 342.0
+offset_bottom = 660.0
+text = "Iniciar ->"
